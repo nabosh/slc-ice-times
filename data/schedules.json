@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T12:05:57.221908+00:00",
+  "last_updated": "2026-12-10T05:27:16.519783+00:00",
   "rinks": [
     {
       "id": "acord",
@@ -1089,48 +1089,6 @@
       "lng": -111.638177,
       "notice": null,
       "sessions": [
-        {
-          "date": "2026-12-09",
-          "type": "stick_and_puck",
-          "start": "06:30",
-          "end": "08:30"
-        },
-        {
-          "date": "2026-12-09",
-          "type": "public_skate",
-          "start": "11:30",
-          "end": "13:30"
-        },
-        {
-          "date": "2026-12-09",
-          "type": "stick_and_puck",
-          "start": "12:00",
-          "end": "13:00"
-        },
-        {
-          "date": "2026-12-09",
-          "type": "stick_and_puck",
-          "start": "13:00",
-          "end": "14:00"
-        },
-        {
-          "date": "2026-12-09",
-          "type": "stick_and_puck",
-          "start": "15:30",
-          "end": "16:30"
-        },
-        {
-          "date": "2026-12-09",
-          "type": "public_skate",
-          "start": "19:00",
-          "end": "21:00"
-        },
-        {
-          "date": "2026-12-09",
-          "type": "public_skate",
-          "start": "19:15",
-          "end": "20:30"
-        },
         {
           "date": "2026-12-10",
           "type": "stick_and_puck",
@@ -2300,6 +2258,18 @@
           "type": "public_skate",
           "start": "19:45",
           "end": "20:45"
+        },
+        {
+          "date": "2027-02-08",
+          "type": "public_skate",
+          "start": "11:30",
+          "end": "13:30"
+        },
+        {
+          "date": "2027-02-08",
+          "type": "public_skate",
+          "start": "19:00",
+          "end": "21:00"
         }
       ]
     }
