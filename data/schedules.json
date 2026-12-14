@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T13:57:18.657655+00:00",
+  "last_updated": "2026-12-14T05:25:07.130595+00:00",
   "rinks": [
     {
       "id": "acord",
@@ -2234,6 +2234,24 @@
           "type": "public_skate",
           "start": "19:15",
           "end": "20:30"
+        },
+        {
+          "date": "2027-02-12",
+          "type": "stick_and_puck",
+          "start": "06:30",
+          "end": "08:30"
+        },
+        {
+          "date": "2027-02-12",
+          "type": "public_skate",
+          "start": "11:30",
+          "end": "13:30"
+        },
+        {
+          "date": "2027-02-12",
+          "type": "public_skate",
+          "start": "19:00",
+          "end": "21:00"
         }
       ]
     }
