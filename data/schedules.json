@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T05:45:40.160901+00:00",
+  "last_updated": "2026-12-20T19:00:41.949687+00:00",
   "rinks": [
     {
       "id": "acord",
@@ -22,18 +22,6 @@
       "lng": -111.8878,
       "notice": null,
       "sessions": [
-        {
-          "date": "2026-12-19",
-          "type": "public_skate",
-          "start": "18:45",
-          "end": "20:15"
-        },
-        {
-          "date": "2026-12-19",
-          "type": "drop_in",
-          "start": "20:30",
-          "end": "22:00"
-        },
         {
           "date": "2026-12-20",
           "type": "public_skate",
@@ -364,18 +352,6 @@
       "lng": -111.8345,
       "notice": null,
       "sessions": [
-        {
-          "date": "2026-12-19",
-          "type": "public_skate",
-          "start": "13:45",
-          "end": "15:45"
-        },
-        {
-          "date": "2026-12-19",
-          "type": "public_skate",
-          "start": "19:00",
-          "end": "21:00"
-        },
         {
           "date": "2026-12-20",
           "type": "public_skate",
