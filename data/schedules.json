@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T21:10:57.108022+00:00",
+  "last_updated": "2027-01-01T07:44:22.129017+00:00",
   "rinks": [
     {
       "id": "acord",
@@ -22,24 +22,6 @@
       "lng": -111.8878,
       "notice": null,
       "sessions": [
-        {
-          "date": "2026-12-31",
-          "type": "stick_and_puck",
-          "start": "10:00",
-          "end": "11:00"
-        },
-        {
-          "date": "2026-12-31",
-          "type": "public_skate",
-          "start": "11:15",
-          "end": "13:15"
-        },
-        {
-          "date": "2026-12-31",
-          "type": "public_skate",
-          "start": "13:45",
-          "end": "15:45"
-        },
         {
           "date": "2027-01-02",
           "type": "public_skate",
@@ -89,46 +71,70 @@
           "end": "21:00"
         },
         {
-          "date": "2027-01-07",
-          "type": "stick_and_puck",
-          "start": "10:00",
-          "end": "11:00"
-        },
-        {
-          "date": "2027-01-07",
-          "type": "public_skate",
-          "start": "13:15",
-          "end": "14:45"
-        },
-        {
-          "date": "2027-01-11",
+          "date": "2027-01-06",
           "type": "stick_and_puck",
           "start": "07:30",
           "end": "08:30"
         },
         {
-          "date": "2027-01-11",
+          "date": "2027-01-06",
+          "type": "public_skate",
+          "start": "13:15",
+          "end": "14:45"
+        },
+        {
+          "date": "2027-01-08",
+          "type": "stick_and_puck",
+          "start": "07:30",
+          "end": "08:30"
+        },
+        {
+          "date": "2027-01-08",
+          "type": "public_skate",
+          "start": "10:00",
+          "end": "11:30"
+        },
+        {
+          "date": "2027-01-08",
           "type": "drop_in",
           "start": "11:45",
           "end": "13:15"
         },
         {
-          "date": "2027-01-13",
-          "type": "stick_and_puck",
-          "start": "07:30",
-          "end": "08:30"
-        },
-        {
-          "date": "2027-01-13",
+          "date": "2027-01-10",
           "type": "public_skate",
           "start": "13:15",
           "end": "14:45"
         },
         {
-          "date": "2027-01-15",
+          "date": "2027-01-12",
           "type": "stick_and_puck",
-          "start": "07:30",
-          "end": "08:30"
+          "start": "10:00",
+          "end": "11:00"
+        },
+        {
+          "date": "2027-01-12",
+          "type": "public_skate",
+          "start": "13:15",
+          "end": "14:45"
+        },
+        {
+          "date": "2027-01-12",
+          "type": "public_skate",
+          "start": "19:00",
+          "end": "21:00"
+        },
+        {
+          "date": "2027-01-14",
+          "type": "stick_and_puck",
+          "start": "10:00",
+          "end": "11:00"
+        },
+        {
+          "date": "2027-01-14",
+          "type": "public_skate",
+          "start": "13:15",
+          "end": "14:45"
         },
         {
           "date": "2027-01-19",
@@ -233,24 +239,6 @@
       "notice": null,
       "sessions": [
         {
-          "date": "2026-12-31",
-          "type": "stick_and_puck",
-          "start": "06:00",
-          "end": "07:00"
-        },
-        {
-          "date": "2026-12-31",
-          "type": "stick_and_puck",
-          "start": "07:15",
-          "end": "08:15"
-        },
-        {
-          "date": "2026-12-31",
-          "type": "public_skate",
-          "start": "10:00",
-          "end": "12:00"
-        },
-        {
           "date": "2027-01-02",
           "type": "public_skate",
           "start": "13:45",
@@ -311,34 +299,76 @@
           "end": "14:00"
         },
         {
-          "date": "2027-01-07",
+          "date": "2027-01-06",
+          "type": "stick_and_puck",
+          "start": "09:15",
+          "end": "10:15"
+        },
+        {
+          "date": "2027-01-06",
           "type": "public_skate",
+          "start": "09:45",
+          "end": "11:45"
+        },
+        {
+          "date": "2027-01-06",
+          "type": "stick_and_puck",
           "start": "10:30",
-          "end": "12:30"
+          "end": "11:30"
         },
         {
-          "date": "2027-01-07",
+          "date": "2027-01-06",
+          "type": "drop_in",
+          "start": "11:45",
+          "end": "13:15"
+        },
+        {
+          "date": "2027-01-06",
           "type": "stick_and_puck",
-          "start": "13:15",
-          "end": "14:15"
+          "start": "13:45",
+          "end": "14:45"
         },
         {
-          "date": "2027-01-07",
+          "date": "2027-01-08",
+          "type": "drop_in",
+          "start": "06:00",
+          "end": "07:30"
+        },
+        {
+          "date": "2027-01-08",
           "type": "stick_and_puck",
-          "start": "14:15",
-          "end": "15:15"
+          "start": "07:45",
+          "end": "08:45"
         },
         {
-          "date": "2027-01-07",
-          "type": "stick_and_puck",
-          "start": "15:30",
-          "end": "16:30"
-        },
-        {
-          "date": "2027-01-07",
+          "date": "2027-01-08",
           "type": "public_skate",
-          "start": "20:00",
-          "end": "21:30"
+          "start": "09:45",
+          "end": "11:45"
+        },
+        {
+          "date": "2027-01-08",
+          "type": "stick_and_puck",
+          "start": "10:30",
+          "end": "11:30"
+        },
+        {
+          "date": "2027-01-08",
+          "type": "stick_and_puck",
+          "start": "11:45",
+          "end": "12:45"
+        },
+        {
+          "date": "2027-01-08",
+          "type": "stick_and_puck",
+          "start": "13:00",
+          "end": "14:00"
+        },
+        {
+          "date": "2027-01-08",
+          "type": "public_skate",
+          "start": "15:15",
+          "end": "17:15"
         },
         {
           "date": "2027-01-19",
@@ -503,120 +533,6 @@
       "notice": null,
       "sessions": [
         {
-          "date": "2026-12-01",
-          "type": "stick_and_puck",
-          "start": "11:30",
-          "end": "12:30"
-        },
-        {
-          "date": "2026-12-01",
-          "type": "stick_and_puck",
-          "start": "12:30",
-          "end": "13:30"
-        },
-        {
-          "date": "2026-12-02",
-          "type": "stick_and_puck",
-          "start": "05:30",
-          "end": "06:30"
-        },
-        {
-          "date": "2026-12-07",
-          "type": "stick_and_puck",
-          "start": "05:30",
-          "end": "06:30"
-        },
-        {
-          "date": "2026-12-08",
-          "type": "stick_and_puck",
-          "start": "11:30",
-          "end": "12:30"
-        },
-        {
-          "date": "2026-12-08",
-          "type": "stick_and_puck",
-          "start": "12:30",
-          "end": "13:30"
-        },
-        {
-          "date": "2026-12-09",
-          "type": "stick_and_puck",
-          "start": "05:30",
-          "end": "06:30"
-        },
-        {
-          "date": "2026-12-14",
-          "type": "stick_and_puck",
-          "start": "05:30",
-          "end": "06:30"
-        },
-        {
-          "date": "2026-12-15",
-          "type": "stick_and_puck",
-          "start": "11:30",
-          "end": "12:30"
-        },
-        {
-          "date": "2026-12-15",
-          "type": "stick_and_puck",
-          "start": "12:30",
-          "end": "13:30"
-        },
-        {
-          "date": "2026-12-16",
-          "type": "stick_and_puck",
-          "start": "05:30",
-          "end": "06:30"
-        },
-        {
-          "date": "2026-12-21",
-          "type": "stick_and_puck",
-          "start": "05:30",
-          "end": "06:30"
-        },
-        {
-          "date": "2026-12-22",
-          "type": "stick_and_puck",
-          "start": "11:30",
-          "end": "12:30"
-        },
-        {
-          "date": "2026-12-22",
-          "type": "stick_and_puck",
-          "start": "12:30",
-          "end": "13:30"
-        },
-        {
-          "date": "2026-12-23",
-          "type": "stick_and_puck",
-          "start": "05:30",
-          "end": "06:30"
-        },
-        {
-          "date": "2026-12-28",
-          "type": "stick_and_puck",
-          "start": "05:30",
-          "end": "06:30"
-        },
-        {
-          "date": "2026-12-29",
-          "type": "stick_and_puck",
-          "start": "11:30",
-          "end": "12:30"
-        },
-        {
-          "date": "2026-12-29",
-          "type": "stick_and_puck",
-          "start": "12:30",
-          "end": "13:30"
-        },
-        {
-          "date": "2026-12-30",
-          "type": "stick_and_puck",
-          "start": "05:30",
-          "end": "06:30"
-        },
-        {
           "date": "2027-01-04",
           "type": "stick_and_puck",
           "start": "05:30",
@@ -708,6 +624,102 @@
         },
         {
           "date": "2027-01-27",
+          "type": "stick_and_puck",
+          "start": "05:30",
+          "end": "06:30"
+        },
+        {
+          "date": "2027-02-01",
+          "type": "stick_and_puck",
+          "start": "05:30",
+          "end": "06:30"
+        },
+        {
+          "date": "2027-02-02",
+          "type": "stick_and_puck",
+          "start": "11:30",
+          "end": "12:30"
+        },
+        {
+          "date": "2027-02-02",
+          "type": "stick_and_puck",
+          "start": "12:30",
+          "end": "13:30"
+        },
+        {
+          "date": "2027-02-03",
+          "type": "stick_and_puck",
+          "start": "05:30",
+          "end": "06:30"
+        },
+        {
+          "date": "2027-02-08",
+          "type": "stick_and_puck",
+          "start": "05:30",
+          "end": "06:30"
+        },
+        {
+          "date": "2027-02-09",
+          "type": "stick_and_puck",
+          "start": "11:30",
+          "end": "12:30"
+        },
+        {
+          "date": "2027-02-09",
+          "type": "stick_and_puck",
+          "start": "12:30",
+          "end": "13:30"
+        },
+        {
+          "date": "2027-02-10",
+          "type": "stick_and_puck",
+          "start": "05:30",
+          "end": "06:30"
+        },
+        {
+          "date": "2027-02-15",
+          "type": "stick_and_puck",
+          "start": "05:30",
+          "end": "06:30"
+        },
+        {
+          "date": "2027-02-16",
+          "type": "stick_and_puck",
+          "start": "11:30",
+          "end": "12:30"
+        },
+        {
+          "date": "2027-02-16",
+          "type": "stick_and_puck",
+          "start": "12:30",
+          "end": "13:30"
+        },
+        {
+          "date": "2027-02-17",
+          "type": "stick_and_puck",
+          "start": "05:30",
+          "end": "06:30"
+        },
+        {
+          "date": "2027-02-22",
+          "type": "stick_and_puck",
+          "start": "05:30",
+          "end": "06:30"
+        },
+        {
+          "date": "2027-02-23",
+          "type": "stick_and_puck",
+          "start": "11:30",
+          "end": "12:30"
+        },
+        {
+          "date": "2027-02-23",
+          "type": "stick_and_puck",
+          "start": "12:30",
+          "end": "13:30"
+        },
+        {
+          "date": "2027-02-24",
           "type": "stick_and_puck",
           "start": "05:30",
           "end": "06:30"
@@ -1889,6 +1901,18 @@
         },
         {
           "date": "2027-03-01",
+          "type": "public_skate",
+          "start": "19:00",
+          "end": "21:00"
+        },
+        {
+          "date": "2027-03-02",
+          "type": "public_skate",
+          "start": "11:00",
+          "end": "12:00"
+        },
+        {
+          "date": "2027-03-02",
           "type": "public_skate",
           "start": "19:00",
           "end": "21:00"
